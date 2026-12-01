@@ -52,24 +52,24 @@ def calculatePoints(evaluationQuery):
     if evaluationQuery == "building":
         base_score_complexity = 0
         complexities = []
-        complexities.append( input("enter shape complexity: h/m/l"))
-        complexities.append( input("enter roof complexity: h/m/l"))
-        complexities.append( input("enter details complexity: h/m/l"))
-        complexities.append( input("enter garden complexity: h/m/l"))
-        complexities.append( input("enter overhang complexity: h/m/l"))
+        complexities.append( input("enter shape complexity: h/m/l").lower())
+        complexities.append( input("enter roof complexity: h/m/l").lower())
+        complexities.append( input("enter details complexity: h/m/l").lower())
+        complexities.append( input("enter garden complexity: h/m/l").lower())
+        complexities.append( input("enter overhang complexity: h/m/l").lower())
         
     elif evaluationQuery == "road":
         base_score_complexity = 0
         complexities = []
-        complexities.append(input("enter detail complexity: h/m/l"))
-        complexities.append(input("enter layout complexity: h/m/l"))
+        complexities.append(input("enter detail complexity: h/m/l").lower())
+        complexities.append(input("enter layout complexity: h/m/l").lower())
         
     elif evaluationQuery == "park":
         base_score_complexity = 0
         complexities = []
-        complexities.append(input("enter layout (eg paths) complexity: h/m/l"))
-        complexities.append(input("enter trees complexity: h/m/l"))
-        complexities.append(input("enter bushes/flora complexity: h/m/l"))
+        complexities.append(input("enter layout (eg paths) complexity: h/m/l").lower())
+        complexities.append(input("enter trees complexity: h/m/l").lower())
+        complexities.append(input("enter bushes/flora complexity: h/m/l").lower())
         
     for c in complexities:
         if c == "h":
@@ -80,7 +80,7 @@ def calculatePoints(evaluationQuery):
 
     # quality
     base_score_quality = 0
-    quality = input("enter quality: h/m/l")
+    quality = input("enter quality: h/m/l").lower()
     if quality == "h":
         base_score_quality = 4
     elif quality == "m":
